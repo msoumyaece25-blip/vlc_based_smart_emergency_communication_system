@@ -1,5 +1,4 @@
 # vlc_based_smart_emergency_communication_system
-#*UNIT A CODING* 
 
 // =====================================================
 // VLC-BASED SMART EMERGENCY COMMUNICATION SYSTEM
