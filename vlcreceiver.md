@@ -1,4 +1,5 @@
-*UNIT B CODING* 
+// VLC-BASED SMART EMERGENCY COMMUNICATION SYSTEM
+// UNIT B - receiver 
 
 const int RX_SENSOR = 35;
 const int TX_LED = 25;
